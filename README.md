@@ -18,6 +18,12 @@
 
 </div>
 
+## 🌎 English TL;DR
+
+Statistics & Data Science undergraduate at **USP (ICMC)** building **data products with statistical rigor**: offline-first mobile/desktop apps, data-quality and DataOps tooling, and causal inference / forecasting labs. Strong TypeScript and Python engineering with tests, CI and honest documentation — every claim in this portfolio is backed by a runnable repository with its architecture, quickstart and known limitations written down.
+
+> O detalhamento completo dos projetos está abaixo, em português.
+
 ## 🧭 Princípios de Engenharia & Filosofia de Trabalho
 
 - 🔬 **Evidence Before Claims**: Protocolo estrito anti-overclaim — *Static Code ≠ Unit Test ≠ Live Integration ≠ Production*. Nenhuma métrica é afirmada sem prova empírica.
